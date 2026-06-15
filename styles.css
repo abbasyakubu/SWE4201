@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    background: linear-gradient(145deg, #f0f4fa 0%, #d9e2ed 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+/* -----------------------------------------------
+   MAIN CARD COMPONENT
+   - Responsive, modern, soft shadows
+   - Hover effect adds subtle elevation
+-------------------------------------------------- */
+.card {
+    max-width: 360px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0,0,0,0.05);
+    transition: transform 0.25s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 40px -16px rgba(0, 0, 0, 0.25);
+}
+
+/* -----------------------------------------------
+   CARD HEADER (dark gradient background)
+   Contains avatar, name and badge
+-------------------------------------------------- */
+.card-header {
+    background: linear-gradient(120deg, #2b3b4e, #1d2c3a);
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    text-align: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    background: #f9c74f;
+    border-radius: 50%;
+    margin: 0 auto 0.75rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 18px -8px rgba(0, 0, 0, 0.3);
+    border: 3px solid white;
+    transition: transform 0.2s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.02);
+}
+
+.avatar span {
+    font-size: 3.6rem;
+    font-weight: 500;
+    color: #2d3e50;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+}
+
+.card-header h2 {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    margin-top: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(4px);
+    padding: 0.25rem 1rem;
+    border-radius: 40px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #f8f9fa;
+    margin-top: 0.5rem;
+}
+
+/* -----------------------------------------------
+   CARD BODY (white area)
+   Contact items, description, social links & button
+-------------------------------------------------- */
+.card-body {
+    padding: 1.8rem 1.8rem 1.2rem 1.8rem;
+    background: white;
+}
+
+/* individual info rows (email, location, job) */
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 1.1rem;
+    font-size: 1rem;
+    color: #1e2a36;
+    padding: 0.2rem 0;
+    border-bottom: 1px dashed #e9edf2;
+}
+
+.info-item:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.info-icon {
+    width: 32px;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: normal;
+}
+
+.info-text {
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.info-text span {
+    font-weight: 400;
+    color: #4a5c6c;
+    font-size: 0.9rem;
+}
+
+/* description box - soft background */
+.description {
+    background: #f8fafd;
+    padding: 1rem 1.2rem;
+    border-radius: 1.5rem;
+    margin: 1.2rem 0 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: #2c3f4f;
+    border: 1px solid #eef2f7;
+}
+
+/* social links row (simple icons) */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin: 1.2rem 0 0.6rem 0;
+}
+
+.social-link {
+    background: #eef2f7;
+    width: 42px;
+    height: 42px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    text-decoration: none;
+    color: #2c3e50;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    background: #2b3b4e;
+    color: white;
+    transform: scale(1.08);
+}
+
+/* call-to-action button */
+.action-btn {
+    display: block;
+    width: 100%;
+    background: white;
+    border: 1.5px solid #cbdae6;
+    padding: 0.75rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    text-align: center;
+    text-decoration: none;
+    color: #1f2e3a;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.action-btn:hover {
+    background: #2b3b4e;
+    border-color: #2b3b4e;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* optional small responsive adjustment */
+@media (max-width: 450px) {
+    .card {
+        max-width: 94%;
+    }
+    .card-body {
+        padding: 1.4rem;
+    }
+    .avatar {
+        width: 95px;
+        height: 95px;
+    }
+    .avatar span {
+        font-size: 3rem;
+    }
+    .card-header h2 {
+        font-size: 1.6rem;
+    }
+}
