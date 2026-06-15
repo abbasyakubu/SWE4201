@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Profile Card | Separate CSS</title>
+    <!-- Link to external CSS file (styles.css) -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <!-- Card header: avatar + name + title -->
+        <div class="card-header">
+            <div class="avatar">
+                <span>✨</span>
+            </div>
+            <h2>Alex Morgan</h2>
+            <div class="badge">Creative Developer</div>
+        </div>
+
+        <!-- Card body: contact info, bio and social -->
+        <div class="card-body">
+            <div class="info-item">
+                <div class="info-icon">📧</div>
+                <div class="info-text">alex.morgan@creativ.dev</div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-text">Austin, Texas</div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon">💼</div>
+                <div class="info-text">Frontend architect <span>· 8+ years</span></div>
+            </div>
+
+            <div class="description">
+                🌟 Passionate about minimal UI, responsive design and interactive experiences. 
+                I love turning ideas into polished web products.
+            </div>
+
+            <!-- simple social icon row (just for style, no actual links) -->
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                <a href="#" class="social-link" aria-label="GitHub">🐙</a>
+                <a href="#" class="social-link" aria-label="LinkedIn">🔗</a>
+            </div>
+
+            <!-- subtle extra button (call to action style) -->
+            <a href="#" class="action-btn">📬  Contact me</a>
+        </div>
+    </div>
+</body>
+</html>
